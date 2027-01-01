@@ -10,6 +10,12 @@ It is also possible to use the "old" Power Function IR Modules and control them 
 
 This fork adds full support for [NimBLE-Arduino](https://github.com/h2zero/NimBLE-Arduino) version 2.x (tested with 2.3.7).
 
+I will probably not update this fork anymore, since I made a new library that offers high-level abstractions alongside fine-grained control and insight into the lego system: [Rbel12/Lpf2](https://github.com/Rbel12b/Lpf2)
+
+If you're just looking for a maintained version of the Legoino library, take a look at [SFrijters's fork](https://github.com/SFrijters/legoino), it has some of my changes too! Though sadly the owner of the original library doesn't look at PR's anymore, so it is hard to "cherry pick" the working stuff from all the forks.
+
+If you're looking for deeper control of LEGO hubs and "Lpf2 devices" (LEGO Power Functions 2.0: these devices are supported by hubs like the Control+, Boost, etc.), take a look at my other library I mentioned above ([Rbel12/Lpf2](https://github.com/Rbel12b/Lpf2)).
+
 ### NimBLE 2.x changes in `Lpf2Hub.cpp`
 
 - **Scan API**: `pBLEScan->start()` replaced with blocking `pBLEScan->getResults()` (NimBLE 2.x `start()` is non-blocking)
@@ -75,7 +81,9 @@ You can find different examples in the "examples" folder. You can select the exa
 
 ## Setup and Usage
 
-Just install the library via the Arduino Library Manager.
+~~Just install the library via the Arduino Library Manager.~~
+
+You will have to clone this repo into the arduino libraries folder. If you don't know how to do it, I recommend looking it up somewhere.
 
 ## First example
 
